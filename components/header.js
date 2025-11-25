@@ -46,15 +46,15 @@ function headerComponent(el) {
   const btnContactos = componentEl.querySelector("#btn-contactos");
 
   btnPortfolio.addEventListener("click", () => {
-    window.location.href = "./portfolio.html";
+    window.location.href = "/web-components/portfolio.html";
   });
 
   btnServicios.addEventListener("click", () => {
-    window.location.href = "./servicios.html";
+    window.location.href = "/web-components/servicios.html";
   });
 
   btnContactos.addEventListener("click", () => {
-    window.location.href = "./contacto.html";
+    window.location.href = "/web-components/contacto.html";
   });
 
   (function () {
@@ -77,15 +77,15 @@ function headerComponent(el) {
   const btnContactosModal = componentEl.querySelector("#btn-contactos-modal");
 
   btnPortfolioModal.addEventListener("click", () => {
-    window.location.href = "./portfolio.html";
+    window.location.href = "/web-components/portfolio.html";
   });
 
   btnServiciosModal.addEventListener("click", () => {
-    window.location.href = "./servicios.html";
+    window.location.href = "/web-components/servicios.html";
   });
 
   btnContactosModal.addEventListener("click", () => {
-    window.location.href = "./contacto.html";
+    window.location.href = "/web-components/contacto.html";
   });
 
   el.appendChild(componentEl);
