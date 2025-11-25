@@ -46,11 +46,11 @@ function footerComponent(el) {
   const btnContactos = componentEl.querySelector("#btn-contacto");
 
   btnServicios.addEventListener("click", () => {
-    window.location.href = "../servicios.html";
+    window.location.href = "./servicios.html";
   });
 
   btnContactos.addEventListener("click", () => {
-    window.location.href = "../contacto.html";
+    window.location.href = "./contacto.html";
   });
 
   el.appendChild(componentEl);
