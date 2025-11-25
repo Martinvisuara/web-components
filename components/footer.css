@@ -1,0 +1,62 @@
+.footer__content {
+  background-color: #0f1113;
+  height: 534px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+@media (min-width: 960px) {
+  .footer__content {
+    background-color: #13171c;
+    height: 400px;
+  }
+}
+
+.footer__content-logo {
+  padding: 79px 0 38px;
+}
+
+.footer__contactos {
+}
+
+@media (min-width: 960px) {
+  .footer__contactos {
+    display: flex;
+    gap: 90px;
+  }
+}
+
+.footer__icono-texto {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 18px;
+  font-family: "Poppins";
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+
+.footer__redes-sociales {
+  padding: 30px 0 0;
+}
+
+.footer__redes {
+  background-color: #192130;
+  height: 48px;
+  width: 48px;
+  margin: 0 10px;
+  border-radius: 50%;
+  border: none;
+}
+
+.footer__redes-iconos {
+}
+
+.footer__enlace {
+  margin-top: 50px;
+  text-decoration: none;
+  color: #eeeeeebf;
+  font-size: 18px;
+}

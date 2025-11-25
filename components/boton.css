@@ -1,0 +1,21 @@
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: #00adb5;
+  border: none;
+  border-radius: 24px;
+  color: black;
+  height: 59px;
+  width: 100%;
+  font-size: 18px;
+  font-family: "Poppins", sans-serif;
+}
+
+@media (min-width: 960px) {
+  .button {
+    width: 230px;
+    height: 55px;
+  }
+}

@@ -1,0 +1,128 @@
+.misServicios-content {
+  background-color: #393e4680;
+  width: 324px;
+  height: auto;
+  border-radius: 16px;
+  margin: auto;
+  padding: 42px 29px 48px;
+}
+
+.misServicios__cards-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 48px 0;
+}
+
+@media (min-width: 960px) {
+  .misServicios__cards-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 48px;
+    margin: auto;
+  }
+}
+
+.misServicios__card-imgs {
+  display: flex;
+  gap: 10px;
+  height: 158px;
+  width: 100%;
+  justify-content: center;
+  position: relative;
+}
+
+.misServicios__card-img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+}
+
+/* -------------------------------------------------
+    CUANDO QUEDA **1 SOLA IMAGEN**
+-------------------------------------------------- */
+.misServicios__card-imgs img:only-child {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* -------------------------------------------------
+    CUANDO HAY **2 IMÁGENES**
+-------------------------------------------------- */
+
+/* Primer imagen (si hay exactamente 2) */
+.misServicios__card-imgs img:first-child:nth-last-child(2) {
+  position: absolute;
+  width: 140px;
+  height: 140px;
+  top: 20px;
+  left: 10px;
+  object-fit: cover;
+}
+
+/* Segunda imagen (exactamente 2) */
+.misServicios__card-imgs img:first-child:nth-last-child(2) + img {
+  position: absolute;
+  width: 140px;
+  height: 140px;
+  top: 0;
+  right: 10px;
+  object-fit: cover;
+}
+
+/* -------------------------------------------------
+    CUANDO HAY **3 IMÁGENES**
+-------------------------------------------------- */
+
+/* Primera (si hay exactamente 3) */
+.misServicios__card-imgs img:first-child:nth-last-child(3) {
+  position: absolute;
+  width: 110px;
+  height: 110px;
+  top: 40px;
+  left: 0;
+  object-fit: cover;
+}
+
+/* Segunda (exactamente 3) */
+.misServicios__card-imgs img:first-child:nth-last-child(3) + img {
+  position: absolute;
+  width: 140px;
+  height: 140px;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  object-fit: cover;
+}
+
+/* Tercera (exactamente 3) */
+.misServicios__card-imgs img:nth-child(3):nth-last-child(1) {
+  position: absolute;
+  width: 110px;
+  height: 110px;
+  top: 40px;
+  right: 0;
+  object-fit: cover;
+}
+
+.misServicios__card-content-text {
+}
+
+.misServicios__card-titulo {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  font-size: 33px;
+  font-weight: 700;
+  color: #eeeeee;
+  text-align: center;
+}
+
+.misServicios-card-parrafo {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #eeeeee;
+}

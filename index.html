@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./components/header.css" />
+    <script defer src="./components/header.js"></script>
+
+    <link rel="stylesheet" href="./components/card.css" />
+    <script defer src="./components/card.js"></script>
+
+    <link rel="stylesheet" href="./components/footer.css" />
+    <script defer src="./components/footer.js"></script>
+
+    <link rel="stylesheet" href="./components/boton.css" />
+    <script defer src="./components/boton.js"></script>
+
+    <link rel="stylesheet" href="./pages/index.css" />
+    <script defer src="./pages/index.js"></script>
+  </head>
+  <body>
+    <header class="header">
+      <div class="header-component"></div>
+    </header>
+    <section class="bienvenida">
+      <div class="bienvenida__content"></div>
+      <template id="bienvenida__content-template">
+        <div class="bienvenida__content">
+          <h1 class="bienvenida__titulo">
+            <span class="hola">HOLA</span>
+            <span class="soy">SOY</span>
+            <span class="martin">MARTIN</span>
+          </h1>
+          <img src="" alt="" class="bienvenida__img" />
+        </div>
+      </template>
+    </section>
+    <section class="presentacion">
+      <div class="presentacion__container"></div>
+      <template id="presentacion__content-template">
+        <div class="presentacion__content">
+          <div class="presentacion__content-text">
+            <h2 class="presentacion__texto">Soy Martin</h2>
+            <p class="presentacion__parrafo">
+              Soy Fullstack Developer de Bella Vista, Tucumán, Argentina. Me
+              formé en APX School y también soy Técnico Superior en Robótica
+              Industrial. Me gusta crear soluciones tecnológicas que combinan
+              creatividad y lógica. Tengo un nivel intermedio de inglés y
+              siempre busco aprender nuevas herramientas para seguir mejorando
+              como desarrollador.
+            </p>
+          </div>
+          <img src="" alt="" class="presentacio__img" />
+        </div>
+      </template>
+    </section>
+    <section class="misServicios">
+      <h2 class="misServicios__titulo">
+        <span class="mis">Mis</span> <span class="servicios">Servicios</span>
+      </h2>
+      <div class="misServicios__cards-container"></div>
+    </section>
+    <div class="misServicios-component"></div>
+    <section class="formulario">
+      <section class="formulario-container">
+        <h2 class="formulario-titulo">Escribeme</h2>
+        <form class="form-contacto" id="contact-form">
+          <label>
+            <h3 class="form-contacto__label">Nombre</h3>
+            <input
+              type="text"
+              class="form-contacto__input"
+              placeholder="   Tu nombre"
+            />
+          </label>
+          <label>
+            <h3 class="form-contacto__label">Email</h3>
+            <input
+              type="text"
+              class="form-contacto__input"
+              placeholder="   tu@mail.com"
+            />
+          </label>
+          <label>
+            <h3 class="form-contacto__label">Mensaje</h3>
+            <textarea class="form-contacto__textarea"></textarea>
+          </label>
+          <div class="contenedor-button">
+            <div class="boton-component"></div>
+          </div>
+        </form>
+      </section>
+    </section>
+    <footer class="footer">
+      <div class="footer-component"></div>
+    </footer>
+  </body>
+</html>

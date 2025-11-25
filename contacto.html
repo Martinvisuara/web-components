@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contacto</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./components/header.css" />
+    <script defer src="./components/header.js"></script>
+
+    <link rel="stylesheet" href="./components/footer.css" />
+    <script defer src="./components/footer.js"></script>
+
+    <link rel="stylesheet" href="./components/boton.css" />
+    <script defer src="./components/boton.js"></script>
+
+    <link rel="stylesheet" href="./pages/contacto.css" />
+    <script defer src="./pages/contacto.js"></script>
+  </head>
+  <body>
+    <header class="header">
+      <div class="header-component"></div>
+    </header>
+    <section class="formulario">
+      <section class="formulario-container">
+        <h2 class="formulario-titulo">Escribeme</h2>
+        <form class="form-contacto" id="contact-form">
+          <label>
+            <h3 class="form-contacto__label">Nombre</h3>
+            <input
+              type="text"
+              class="form-contacto__input"
+              placeholder="   Tu nombre"
+            />
+          </label>
+          <label>
+            <h3 class="form-contacto__label">Email</h3>
+            <input
+              type="text"
+              class="form-contacto__input"
+              placeholder="   tu@mail.com"
+            />
+          </label>
+          <label>
+            <h3 class="form-contacto__label">Mensaje</h3>
+            <textarea class="form-contacto__textarea"></textarea>
+          </label>
+          <div class="contenedor-button">
+            <div class="boton-component"></div>
+          </div>
+        </form>
+      </section>
+    </section>
+    <footer class="footer">
+      <div class="footer-component"></div>
+    </footer>
+  </body>
+</html>
